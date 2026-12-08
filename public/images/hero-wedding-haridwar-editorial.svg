@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-label="Sacred Light & Living Stories">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2d1f16" />
+      <stop offset="100%" stop-color="#7d5432" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#e4c283" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#2d1f16" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#g)" />
+  <rect width="1600" height="1000" fill="url(#glow)" />
+  <rect x="28" y="28" width="1544" height="944" fill="none" stroke="#e4c283" stroke-opacity="0.22" stroke-width="1" />
+  
+        <path d="M 590 910 L 590 460 A 210 210 0 0 1 1010 460 L 1010 910" fill="none" stroke="#e4c283" stroke-opacity="0.35" stroke-width="2" />
+        <circle cx="800" cy="420" r="88" fill="#e4c283" fill-opacity="0.18" />
+        <circle cx="800" cy="420" r="42" fill="#e4c283" fill-opacity="0.28" />
+  <g fill="#faf8f5" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">
+    <text x="800" y="578" font-size="54" font-weight="500" letter-spacing="0.5">Sacred Light &amp; Living Stories</text>
+    <text x="800" y="622" font-family="system-ui, sans-serif" font-size="18" fill="#e4c283" letter-spacing="3.5">HARIDWAR · RISHIKESH · DEHRADUN</text>
+  </g>
+</svg>

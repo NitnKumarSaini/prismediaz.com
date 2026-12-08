@@ -1,0 +1,88 @@
+{
+  "siteName": "Karan Studios",
+  "legalName": "Karan Studios Photography & Visual Storytelling LLP",
+  "tagline": "Timeless Editorial Wedding & Portrait Photography in Uttarakhand",
+  "description": "Award-winning wedding, pre-wedding, maternity, corporate, and event photography studio in Haridwar, Rishikesh, and Dehradun. Documentary soul meets editorial craft.",
+  "siteUrl": "https://karanstudios.in",
+  "locale": "en_IN",
+  "language": "en-IN",
+  "lastUpdated": "2026-12-01",
+  "foundedYear": 2016,
+  "priceRange": "₹₹₹",
+  "currency": "INR",
+  "founder": {
+    "name": "Karan",
+    "jobTitle": "Founder & Principal Photographer",
+    "bio": "Karan has documented over 420 weddings and 900+ portrait commissions across Uttarakhand and Northern India since 2016, blending documentary emotion with fine-art natural light.",
+    "image": "/images/founder-karan-studios.svg",
+    "imageAlt": "Karan, Principal Wedding and Editorial Photographer in Haridwar holding a medium format camera",
+    "credentials": [
+      "10+ Years Editorial & Wedding Experience",
+      "420+ Weddings Documented Across India",
+      "99.4% On-Time Gallery Delivery Record",
+      "Featured in WedMeGood & Vogue India Editorial Picks"
+    ],
+    "sameAs": [
+      "https://www.instagram.com/karanstudios",
+      "https://www.youtube.com/@karanstudios",
+      "https://in.pinterest.com/karanstudios",
+      "https://www.linkedin.com/company/karan-studios"
+    ]
+  },
+  "contact": {
+    "email": "hello@karanstudios.in",
+    "phone": "+91-98765-43210",
+    "phoneDisplay": "+91 98765 43210",
+    "whatsapp": "919876543210",
+    "address": {
+      "streetAddress": "Suite 204, Shivalik Heritage Arcade, Ranipur More",
+      "addressLocality": "Haridwar",
+      "addressRegion": "Uttarakhand",
+      "postalCode": "249401",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "latitude": 29.9355,
+      "longitude": 78.1419
+    },
+    "serviceAreas": [
+      "Haridwar",
+      "Rishikesh",
+      "Dehradun",
+      "Mussoorie",
+      "Jim Corbett",
+      "Roorkee",
+      "Delhi NCR"
+    ],
+    "openingHours": [
+      {
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "10:00",
+        "closes": "19:30"
+      }
+    ]
+  },
+  "aggregateRating": {
+    "ratingValue": "4.9",
+    "reviewCount": 148,
+    "bestRating": "5",
+    "worstRating": "1"
+  },
+  "stats": [
+    { "label": "Weddings Documented", "value": 420, "suffix": "+" },
+    { "label": "Years of Craft", "value": 10, "suffix": "+" },
+    { "label": "Client Rating", "value": 4.9, "suffix": "/5", "decimals": 1 },
+    { "label": "Hours Sneak Peek", "value": 72, "suffix": "h" }
+  ],
+  "defaultOgImage": "/images/og-karan-studios-editorial.svg",
+  "navLinks": [
+    { "label": "Portfolio", "href": "/portfolio/" },
+    { "label": "Services", "href": "/services/" },
+    { "label": "Gallery", "href": "/gallery/" },
+    { "label": "Packages", "href": "/packages/" },
+    { "label": "Blog", "href": "/blog/" },
+    { "label": "About", "href": "/about/" },
+    { "label": "FAQ", "href": "/faq/" },
+    { "label": "Contact", "href": "/contact/" }
+  ]
+}

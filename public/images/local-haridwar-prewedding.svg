@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Haridwar Pre-Wedding">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#26281c" />
+      <stop offset="100%" stop-color="#616642" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#ebd08e" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#26281c" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#g)" />
+  <rect width="1200" height="800" fill="url(#glow)" />
+  <rect x="28" y="28" width="1144" height="744" fill="none" stroke="#ebd08e" stroke-opacity="0.22" stroke-width="1" />
+  
+        <circle cx="720" cy="280" r="76" fill="#ebd08e" fill-opacity="0.24" />
+        <polygon points="80,700 480,340 660,700" fill="#000" fill-opacity="0.22" />
+        <polygon points="460,700 750,390 1120,700" fill="#000" fill-opacity="0.16" />
+  <g fill="#faf8f5" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">
+    <text x="600" y="478" font-size="42" font-weight="500" letter-spacing="0.5">Haridwar Pre-Wedding</text>
+    <text x="600" y="522" font-family="system-ui, sans-serif" font-size="18" fill="#ebd08e" letter-spacing="3.5">CHILA FOREST &amp; QUIET RIVERBANKS</text>
+  </g>
+</svg>

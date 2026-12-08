@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Maternity Portraits">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3a2d28" />
+      <stop offset="100%" stop-color="#8f7566" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#edd2a4" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#3a2d28" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#g)" />
+  <rect width="1200" height="800" fill="url(#glow)" />
+  <rect x="28" y="28" width="1144" height="744" fill="none" stroke="#edd2a4" stroke-opacity="0.22" stroke-width="1" />
+  
+        <ellipse cx="600" cy="340" rx="150" ry="200" fill="none" stroke="#edd2a4" stroke-opacity="0.32" stroke-width="1.8" />
+        <circle cx="600" cy="310" r="74" fill="#edd2a4" fill-opacity="0.2" />
+  <g fill="#faf8f5" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">
+    <text x="600" y="478" font-size="42" font-weight="500" letter-spacing="0.5">Maternity Portraits</text>
+    <text x="600" y="522" font-family="system-ui, sans-serif" font-size="18" fill="#edd2a4" letter-spacing="3.5">WARM STUDIO &amp; GOLDEN HOUR</text>
+  </g>
+</svg>

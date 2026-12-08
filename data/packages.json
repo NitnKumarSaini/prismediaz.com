@@ -1,0 +1,77 @@
+{
+  "packages": [
+    {
+      "id": "intimate-story",
+      "name": "Intimate Story",
+      "category": "1-Day Wedding / Elopement",
+      "price": "₹65,000",
+      "numericPrice": 65000,
+      "featured": false,
+      "description": "Designed for single-day weddings, temple pheras, and intimate family celebrations up to 10 hours.",
+      "deliverables": [
+        "1 Lead Candid Photographer + 1 Traditional/Portrait Photographer",
+        "Up to 10 hours continuous ceremony & portrait coverage",
+        "500+ color-graded high-resolution digital photographs",
+        "35 sneak peek highlights delivered within 72 hours",
+        "Private 10-year cloud gallery with full print rights"
+      ]
+    },
+    {
+      "id": "signature-editorial",
+      "name": "Signature Editorial",
+      "category": "2-Day Complete Wedding",
+      "price": "₹1,25,000",
+      "numericPrice": 125000,
+      "featured": true,
+      "badge": "Most Popular",
+      "description": "Our signature two-day wedding coverage spanning Haldi, Mehendi, Sangeet, Baraat, and Pheras.",
+      "deliverables": [
+        "Lead Photographer + 2nd Candid Artist + Traditional Specialist",
+        "4K Cinematic Videographer with gimbal & wireless lapel audio",
+        "900–1,200 individually color-graded photographs",
+        "4–5 minute 4K Highlight Film + Full Ceremony Edit",
+        "Handcrafted 40-sheet Italian-linen layflat photo album",
+        "50+ sneak peek images delivered within 72 hours"
+      ]
+    },
+    {
+      "id": "grand-destination",
+      "name": "Grand Destination",
+      "category": "3-Day Luxury & Destination",
+      "price": "₹2,25,000",
+      "numericPrice": 225000,
+      "featured": false,
+      "description": "Full multi-team documentary & cinema production for grand destination weddings across Uttarakhand and India.",
+      "deliverables": [
+        "Karan as Principal Photographer + 4-member photo/cinema crew",
+        "Complimentary Half-Day Pre-Wedding Session in Haridwar/Rishikesh",
+        "DGCA-certified Aerial Drone coverage (venue permitting)",
+        "1,500+ curated editorial & documentary photographs",
+        "6–8 minute Cinema Film + 60-sec Next-Day Teaser Reel",
+        "Two heirloom layflat albums (Couple + Parents Edition)"
+      ]
+    }
+  ],
+  "addons": [
+    {
+      "name": "DGCA-Compliant Aerial Drone Unit",
+      "price": "₹18,000 / day",
+      "note": "Includes airspace check & 4K aerial venue establishing shots"
+    },
+    {
+      "name": "Same-Day Sangeet / Reception Edit",
+      "price": "₹22,000",
+      "note": "Curated slideshow projected during your evening reception"
+    },
+    {
+      "name": "Fine-Art Parent Album Copy",
+      "price": "₹14,500",
+      "note": "Identical 35-sheet archival print album in linen presentation box"
+    },
+    {
+      "name": "Additional Candid Photographer",
+      "price": "₹15,000 / day",
+      "note": "Recommended for 350+ guest celebrations"
+    }
+  ]
+}

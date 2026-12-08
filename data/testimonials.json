@@ -1,0 +1,47 @@
+[
+  {
+    "id": "rev-1",
+    "author": "Ananya & Rohan Malhotra",
+    "service": "2-Day Wedding Photography",
+    "location": "Pilibhit House, Haridwar",
+    "rating": 5,
+    "datePublished": "2026-10-28",
+    "quote": "Karan and his crew felt like calm family friends throughout our pheras. We received 55 breathtaking sneak peeks before we even unpacked from the wedding, and every grandparent expression was preserved with so much warmth."
+  },
+  {
+    "id": "rev-2",
+    "author": "Meera & Kabir Kapoor",
+    "service": "Pre-Wedding & Wedding Film",
+    "location": "Taj Rishikesh Resort & Spa",
+    "rating": 5,
+    "datePublished": "2026-10-05",
+    "quote": "We were nervous about posing in front of a camera, yet our 6 AM Rishikesh shoot felt completely effortless. Karan timed every frame with the valley sunrise—our save-the-date prints drew compliments from every guest."
+  },
+  {
+    "id": "rev-3",
+    "author": "Tara & Vikram Bisht",
+    "service": "Signature Editorial Wedding",
+    "location": "Dehradun Heritage Estate",
+    "rating": 5,
+    "datePublished": "2026-11-18",
+    "quote": "Zero intrusive flashes during our Anand Karaj and pheras, true-to-life lehenga colors, and an Italian-linen album that feels like an art book. Worth every rupee."
+  },
+  {
+    "id": "rev-4",
+    "author": "Kavya & Siddharth Joshi",
+    "service": "Maternity Portrait Session",
+    "location": "Haridwar Studio & Chila",
+    "rating": 5,
+    "datePublished": "2026-09-09",
+    "quote": "The studio was calm, private, and thoughtfully paced with breaks. We walked away with timeless portraits that look like magazine editorials rather than dated props."
+  },
+  {
+    "id": "rev-5",
+    "author": "Dr. Nidhi Sharma — Shivalik MedTech",
+    "service": "Corporate Summit & Headshots",
+    "location": "SIDCUL Haridwar & Dehradun",
+    "rating": 5,
+    "datePublished": "2026-10-12",
+    "quote": "We needed 45 consistent executive headshots plus two days of conference coverage. Press selects arrived within 18 hours—remarkably organized and reliable."
+  }
+]

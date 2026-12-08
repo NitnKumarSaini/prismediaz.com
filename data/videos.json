@@ -1,0 +1,50 @@
+[
+  {
+    "id": "yt-ananya-rohan-film",
+    "title": "Ananya & Rohan — Haridwar Ganga Pheras Cinema Film",
+    "category": "Wedding",
+    "location": "Pilibhit House, Haridwar",
+    "date": "2026-10-20",
+    "duration": "PT4M32S",
+    "durationLabel": "04:32",
+    "youtubeUrl": "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    "posterImage": "/images/portfolio-ananya-rohan-haridwar.svg",
+    "posterAlt": "Still frame from Ananya and Rohan 4K wedding highlight film beside the Ganges in Haridwar",
+    "width": 1200,
+    "height": 800,
+    "cameraNote": "Sony FX3 · 4K 24fps Cinema · Wireless Lapel Audio",
+    "story": "4K wedding highlight film featuring Vedic chanting by the ghats, golden-hour varmala, and family speeches."
+  },
+  {
+    "id": "yt-meera-kabir-teaser",
+    "title": "Meera & Kabir — Rishikesh Dawn Pre-Wedding Film",
+    "category": "Pre-Wedding",
+    "location": "Tapovan & Shivpuri, Rishikesh",
+    "date": "2026-09-26",
+    "duration": "PT2M15S",
+    "durationLabel": "02:15",
+    "youtubeUrl": "https://youtu.be/aqz-KE-bpKQ",
+    "posterImage": "/images/service-pre-wedding-rishikesh.svg",
+    "posterAlt": "Sunrise couple teaser frame beside the emerald riverbanks in Rishikesh",
+    "width": 1200,
+    "height": 800,
+    "cameraNote": "Sony A7S III · Gimbal + Aerial Drone",
+    "story": "Atmospheric pre-wedding save-the-date film captured across misty Himalayan valley bends at sunrise."
+  },
+  {
+    "id": "yt-tara-vikram-sangeet",
+    "title": "Tara & Vikram — Dehradun Winter Estate Teaser",
+    "category": "Wedding",
+    "location": "Rajpur Road Estate, Dehradun",
+    "date": "2026-11-11",
+    "duration": "PT3M10S",
+    "durationLabel": "03:10",
+    "youtubeUrl": "https://www.youtube.com/watch?v=ScMzIvxBSi4",
+    "posterImage": "/images/portfolio-tara-vikram-dehradun.svg",
+    "posterAlt": "Evening sangeet and winter courtyard reception highlight reel in Dehradun",
+    "width": 1200,
+    "height": 800,
+    "cameraNote": "Dual Cinema Cam · Live Sitar Audio Mix",
+    "story": "A crisp three-minute winter celebration reel blending live classical sitar performances with candid family joy."
+  }
+]

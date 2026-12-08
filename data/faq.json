@@ -1,0 +1,49 @@
+[
+  {
+    "category": "Booking & Pricing",
+    "items": [
+      {
+        "question": "How far in advance should we book Karan Studios?",
+        "answer": "For weddings during peak Uttarakhand seasons (October–March and May–June), booking 4 to 9 months in advance secures our primary creative team. Pre-wedding, maternity, and corporate sessions typically require 2 to 4 weeks notice."
+      },
+      {
+        "question": "What is the booking deposit and payment schedule?",
+        "answer": "A 30% booking retainer reserves your event dates exclusively. 50% is due two weeks prior to the event during our timeline call, and the remaining 20% upon delivery of your digital gallery."
+      },
+      {
+        "question": "Are travel and accommodation charges included for Rishikesh and Dehradun?",
+        "answer": "Haridwar city venues have zero travel fees. For Rishikesh, Dehradun, and Mussoorie, single-day travel is complimentary on Signature and Grand packages; multi-day destination teams require simple twin-sharing lodging arranged by the host."
+      }
+    ]
+  },
+  {
+    "category": "Delivery & Ownership",
+    "items": [
+      {
+        "question": "How fast do we receive our photos after the wedding or shoot?",
+        "answer": "Wedding clients receive 45–60 hand-edited sneak peeks within 72 hours. Full wedding galleries arrive in 3–4 weeks. Pre-wedding shoots take 10 days, maternity 7 days, birthdays 5 days, and corporate press selects 24 hours."
+      },
+      {
+        "question": "Do you deliver unedited RAW files?",
+        "answer": "We deliver every keeper frame—typically 900 to 1,500 high-resolution JPEGs—fully color-graded, exposure-balanced, and culled of blinks or duplicates. RAW negatives remain our studio master files unless specifically licensed for commercial campaigns."
+      },
+      {
+        "question": "Are our photos backed up safely?",
+        "answer": "Yes. Every camera writes simultaneously to dual memory cards on location. Each night after the event, footage is mirrored onto two local NVMe RAID drives plus encrypted cloud backup until your final album is delivered."
+      }
+    ]
+  },
+  {
+    "category": "Style, Drone & Lighting",
+    "items": [
+      {
+        "question": "Do you offer drone photography and 4K wedding films?",
+        "answer": "Yes. Our Signature and Grand collections include 4K gimbal cinema coverage with clean audio recording, and DGCA-registered aerial drones can be added wherever venue and local airspace rules permit."
+      },
+      {
+        "question": "What happens if it rains during our outdoor pre-wedding or wedding?",
+        "answer": "We always prepare a weather-proof backup plan—from heritage verandas and covered glass pavilions to clear umbrellas that actually create romantic rain-lit portraits—plus complimentary rescheduling for standalone pre-wedding shoots if heavy rain hits."
+      }
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Sustainability Conclave">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#161b24" />
+      <stop offset="100%" stop-color="#364559" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#d9b36c" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#161b24" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#g)" />
+  <rect width="1200" height="800" fill="url(#glow)" />
+  <rect x="28" y="28" width="1144" height="744" fill="none" stroke="#d9b36c" stroke-opacity="0.22" stroke-width="1" />
+  
+        <rect x="360" y="240" width="480" height="320" rx="6" fill="none" stroke="#d9b36c" stroke-opacity="0.28" stroke-width="1.5" />
+        <line x1="520" y1="240" x2="520" y2="560" stroke="#d9b36c" stroke-opacity="0.15" />
+        <line x1="680" y1="240" x2="680" y2="560" stroke="#d9b36c" stroke-opacity="0.15" />
+  <g fill="#faf8f5" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">
+    <text x="600" y="478" font-size="42" font-weight="500" letter-spacing="0.5">Sustainability Conclave</text>
+    <text x="600" y="522" font-family="system-ui, sans-serif" font-size="18" fill="#d9b36c" letter-spacing="3.5">HYATT REGENCY, DEHRADUN</text>
+  </g>
+</svg>

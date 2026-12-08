@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" role="img" aria-label="Kavya & Siddharth">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b2e28" />
+      <stop offset="100%" stop-color="#917665" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#f0d3a1" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#3b2e28" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="1500" fill="url(#g)" />
+  <rect width="1200" height="1500" fill="url(#glow)" />
+  <rect x="28" y="28" width="1144" height="1444" fill="none" stroke="#f0d3a1" stroke-opacity="0.22" stroke-width="1" />
+  
+        <ellipse cx="600" cy="690" rx="150" ry="200" fill="none" stroke="#f0d3a1" stroke-opacity="0.32" stroke-width="1.8" />
+        <circle cx="600" cy="660" r="74" fill="#f0d3a1" fill-opacity="0.2" />
+  <g fill="#faf8f5" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">
+    <text x="600" y="828" font-size="42" font-weight="500" letter-spacing="0.5">Kavya &amp; Siddharth</text>
+    <text x="600" y="872" font-family="system-ui, sans-serif" font-size="18" fill="#f0d3a1" letter-spacing="3.5">STUDIO MATERNITY, HARIDWAR</text>
+  </g>
+</svg>

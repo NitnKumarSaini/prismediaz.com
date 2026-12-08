@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Tara & Vikram">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1f241e" />
+      <stop offset="100%" stop-color="#505d4e" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#e5c384" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#1f241e" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#g)" />
+  <rect width="1200" height="800" fill="url(#glow)" />
+  <rect x="28" y="28" width="1144" height="744" fill="none" stroke="#e5c384" stroke-opacity="0.22" stroke-width="1" />
+  
+        <path d="M 390 710 L 390 360 A 210 210 0 0 1 810 360 L 810 710" fill="none" stroke="#e5c384" stroke-opacity="0.35" stroke-width="2" />
+        <circle cx="600" cy="320" r="88" fill="#e5c384" fill-opacity="0.18" />
+        <circle cx="600" cy="320" r="42" fill="#e5c384" fill-opacity="0.28" />
+  <g fill="#faf8f5" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">
+    <text x="600" y="478" font-size="42" font-weight="500" letter-spacing="0.5">Tara &amp; Vikram</text>
+    <text x="600" y="522" font-family="system-ui, sans-serif" font-size="18" fill="#e5c384" letter-spacing="3.5">RAJPUR ESTATE, DEHRADUN</text>
+  </g>
+</svg>

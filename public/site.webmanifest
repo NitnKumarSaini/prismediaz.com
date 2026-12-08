@@ -1,0 +1,18 @@
+{
+  "name": "Karan Studios — Luxury Wedding & Portrait Photography",
+  "short_name": "Karan Studios",
+  "description": "SEO, AEO, and GEO optimized wedding, pre-wedding, maternity, corporate, and event photography studio in Haridwar, Rishikesh & Dehradun.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf8f5",
+  "theme_color": "#171412",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

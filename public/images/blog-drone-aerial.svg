@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-label="Wedding Drone Guide">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#181e26" />
+      <stop offset="100%" stop-color="#3d4f63" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#e3bc73" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#181e26" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#g)" />
+  <rect width="1200" height="750" fill="url(#glow)" />
+  <rect x="28" y="28" width="1144" height="694" fill="none" stroke="#e3bc73" stroke-opacity="0.22" stroke-width="1" />
+  
+        <circle cx="420" cy="265" r="36" fill="#e3bc73" fill-opacity="0.22" />
+        <circle cx="790" cy="290" r="52" fill="#e3bc73" fill-opacity="0.18" />
+        <circle cx="600" cy="225" r="22" fill="#e3bc73" fill-opacity="0.32" />
+        <circle cx="675" cy="335" r="14" fill="#e3bc73" fill-opacity="0.36" />
+  <g fill="#faf8f5" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">
+    <text x="600" y="453" font-size="42" font-weight="500" letter-spacing="0.5">Wedding Drone Guide</text>
+    <text x="600" y="497" font-family="system-ui, sans-serif" font-size="18" fill="#e3bc73" letter-spacing="3.5">DGCA &amp; TWILIGHT ANGLES</text>
+  </g>
+</svg>

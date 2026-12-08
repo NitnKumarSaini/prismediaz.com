@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Pre-Wedding Stories">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a2a29" />
+      <stop offset="100%" stop-color="#4b6b64" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#dfb876" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#1a2a29" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#g)" />
+  <rect width="1200" height="800" fill="url(#glow)" />
+  <rect x="28" y="28" width="1144" height="744" fill="none" stroke="#dfb876" stroke-opacity="0.22" stroke-width="1" />
+  
+        <circle cx="600" cy="290" r="95" fill="#dfb876" fill-opacity="0.22" />
+        <path d="M 0 470 Q 300 420, 600 470 T 1200 470" fill="none" stroke="#dfb876" stroke-opacity="0.38" stroke-width="2" />
+        <path d="M 0 520 Q 300 565, 600 520 T 1200 520" fill="none" stroke="#dfb876" stroke-opacity="0.24" stroke-width="1.5" />
+  <g fill="#faf8f5" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">
+    <text x="600" y="478" font-size="42" font-weight="500" letter-spacing="0.5">Pre-Wedding Stories</text>
+    <text x="600" y="522" font-family="system-ui, sans-serif" font-size="18" fill="#dfb876" letter-spacing="3.5">RISHIKESH GHATS &amp; VALLEY DAWN</text>
+  </g>
+</svg>

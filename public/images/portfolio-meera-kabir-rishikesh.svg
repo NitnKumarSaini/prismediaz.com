@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" role="img" aria-label="Meera & Kabir">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#182829" />
+      <stop offset="100%" stop-color="#4a6c68" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#e3bf7c" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#182829" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="1500" fill="url(#g)" />
+  <rect width="1200" height="1500" fill="url(#glow)" />
+  <rect x="28" y="28" width="1144" height="1444" fill="none" stroke="#e3bf7c" stroke-opacity="0.22" stroke-width="1" />
+  
+        <circle cx="600" cy="640" r="95" fill="#e3bf7c" fill-opacity="0.22" />
+        <path d="M 0 820 Q 300 770, 600 820 T 1200 820" fill="none" stroke="#e3bf7c" stroke-opacity="0.38" stroke-width="2" />
+        <path d="M 0 870 Q 300 915, 600 870 T 1200 870" fill="none" stroke="#e3bf7c" stroke-opacity="0.24" stroke-width="1.5" />
+  <g fill="#faf8f5" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">
+    <text x="600" y="828" font-size="42" font-weight="500" letter-spacing="0.5">Meera &amp; Kabir</text>
+    <text x="600" y="872" font-family="system-ui, sans-serif" font-size="18" fill="#e3bf7c" letter-spacing="3.5">TAPOVAN DAWN, RISHIKESH</text>
+  </g>
+</svg>

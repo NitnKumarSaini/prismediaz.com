@@ -1,0 +1,16 @@
+/* TEAM */
+Studio: Karan Studios
+Lead Photographer: Karan
+Location: Haridwar, Uttarakhand, India
+Site: https://karanstudios.in
+
+/* ARCHITECTURE */
+Framework: Next.js 16 (App Router, Static Export)
+Styling: Tailwind CSS v4
+Motion: Framer Motion
+Optimization: SEO + AEO + GEO First, JSON-LD Structured Data, Semantic HTML5
+Hosting Target: GoDaddy cPanel (Apache / public_html)
+
+/* STANDARDS */
+Standards: HTML5, CSS3, ES2024, Schema.org JSON-LD, llms.txt, WCAG 2.1 AA
+Last Updated: 2026-12-01
